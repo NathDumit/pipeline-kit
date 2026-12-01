@@ -16,3 +16,6 @@ demo_out/
 *.key
 .venv/
 venv/
+
+# Segurança e caches
+node_modules/
