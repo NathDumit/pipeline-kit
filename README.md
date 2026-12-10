@@ -45,7 +45,7 @@ These came from running a real pipeline for the first time:
 
 - It is not a replacement for Airflow, Prefect or Dagster when you need a scheduler UI, distributed workers or backfills. It is a deliberately small tool for a single machine.
 - Scheduling itself (cron or Windows Task Scheduler) is left to the operating system.
-- The monitor's row-drop check needs a history of good runs before it can judge anything.
+- The monitor's row-drop check needs a history of good runs before it can judge anything. 💜
 
 ## License
 
